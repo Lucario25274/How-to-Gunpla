@@ -1,19 +1,97 @@
 body {
-  background-color: gray;
+  background-color: rgb(13, 13, 59);
+  color: white;
 }
-img.headpicture {
-  display: block;
-  margin-left: auto;
-  margin-right: auto;
+/* Typ zeugs */
+h1 {
+  color: #facc15;
 }
 
+h2 {
+  color: lightblue;
+}
+
+h3 {
+  color: orange;
+}
+
+a {
+  color: lightblue;
+}
+
+pre {
+  background-color: black;
+}
+
+code {
+  color: green;
+}
+
+blockquote {
+  color: thistle;
+}
+
+/*  id und klassen */
+#intro {
+  background-color: cornflowerblue;
+}
+
+.content-section {
+  background-color: #2a3047;
+}
+#footnote {
+  background-color: black;
+}
+
+/* Kombo Zeugs*/
 nav {
-  background-color: #c71010;
-  list-style-type: none;
+  background-color: #2a4740;
 }
 
-img.headpicture {
-  display: block;
-  margin-left: auto;
-  margin-right: auto;
+nav a {
+  background-color: #5f10c7;
+  color: white;
+}
+
+section > h1 {
+  background-color: #454e75;
+}
+
+/*  Pseudoklassen  wow*/
+a:hover {
+  background-color: #454e75;
+  color: white;
+}
+a:visited {
+  color: #c4b5fd;
+}
+
+/* Strukturelle Pseudoklassen */
+
+tr:nth-child(even) {
+  background-color: #2a3047;
+}
+
+tr:nth-child(odd) {
+  background-color: #454e75;
+}
+
+th {
+  background-color: #1d4ed8;
+}
+
+#gunpla-kategorien li {
+  color: white; /* vorübergehend so gelöst bin noch unzufrieden damit, weil sonnst die letzten beidne rot sind */
+}
+#gunpla-kategorien li:first-child {
+  color: forestgreen;
+}
+#gunpla-kategorien li:last-child {
+  color: firebrick;
+}
+
+/*  Pseudo Elemente */
+
+p::first-letter {
+  color: #facc15;
 }
