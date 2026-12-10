@@ -1,0 +1,19 @@
+body {
+  background-color: gray;
+}
+img.headpicture {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+nav {
+  background-color: #c71010;
+  list-style-type: none;
+}
+
+img.headpicture {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}

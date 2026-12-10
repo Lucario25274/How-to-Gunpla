@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     
     <link rel="alternate" href="webseite-es.html" hreflang="es" type="text/html" title="Página principal" lang="es" />
+    <link rel="stylesheet" href="css/main.css"/>
     <title>Welcome to how to Gunpla</title>
     <style>
       * {
@@ -13,9 +14,9 @@
   </head>
   <body>
 
-    <header>
+    <header id="intro" class="content-section">
       <h1>Welcome to how to Gunpla!!11!</h1>
-      <img src="media/headpic.jpg" alt="Gundam" width="50%" height="auto" />
+      <img src="media/headpic.jpg" alt="Gundam" width="50%" height="auto"  class="headpicture"/>
       <p><mark>Was geht ab Bro?!?!?</mark></p>
       <p>
         Willst du dir ein paar Tips holen? Oder bist ein newbie in dem Bereich
@@ -255,7 +256,9 @@
             System.out.println("Web Developement ist cool");
           }
         </code></pre>
+      </section>
 
+      <section id=quotes class="content-section">
         <h3>fav quote</h3>
         <blockquote cite="https://www.reddit.com/r/Gundam/comments/2bf0r2/deep_gundam_quotes/?show=original">
           "Building and battling Gunpla is merely a hobby. Unlike the Mobile Suit
@@ -266,35 +269,39 @@
           -Mr.Ral (Gundam Build Fighters episode 6)
 
         </blockquote>
+      </section>
 
-      <h4>My Fav animal</h4>
-<p>SEALS</p>
+      <section id="fav-animal" class="content-section">
+        <h3>My Fav Animal</h3>
+        <p>SEALS</p>
+        <img src="media/seal.jpg" alt="seal" width="300" usemap="#seal-map" />
+        <map name="seal-map">
+          <area
+            shape="circle"
+            coords="150,150,100"
+            href="#about-me"
+            onclick="document.getElementById('seal-audio').play(); return false;"
+            alt="Robben-Sound"
+            title="Klick für Robben-Sound!"
+          />
+        </map>
 
-<img src="media/seal.jpg" alt="seal" width="300" usemap="#seal-map" />
+        <audio id="seal-audio" controls>
+          <source src="sounds&videos/shylili_wompwomp.mp3" type="audio/mpeg" />
+          Dein Browser unterstützt kein Audio.
+        </audio>
 
-<map name="seal-map">
-  <area
-    shape="circle"
-    coords="150,150,100"
-    href="#about-me"
-    onclick="document.getElementById('seal-audio').play(); return false;"
-    alt="Robben-Sound"
-    title="Klick für Robben-Sound!"
-  />
-</map>
+        <video width="640" height="360" controls preload="none">
+          <source src="sounds&videos/chillin_seal.mp4" type="video/mp4" />
+        </video>
 
-<audio id="seal-audio" controls>
-  <source src="sounds&videos/shylili_wompwomp.mp3" type="audio/mpeg" />
-  Dein Browser unterstützt kein Audio.
-</audio>
-
-<video width="640" height="360" controls preload="none">
-  <source src="sounds&videos/chillin_seal.mp4" type="video/mp4" />
-  Dein Browser unterstützt das Video-Tag nicht.
-</video>
-          </section>
+        <marquee behavior="scroll" direction="left" scrollamount="10" style="width: 500px" speed="500">
+          <p>Ich liebe Robben</p>
+        </marquee>
+      </section>
 
 
+      <hr>
       <footer>
         <p>&copy; 2026 Luca Niedlings Website. All rights reserved.  pussy.</p>
       </footer>
